@@ -49,4 +49,4 @@ Packa upp hela arkivet i en separat skrivbar mapp utanför spelet och Four Seaso
 
 ---
 
-[TS1 Mod Studio](https://ts1modstudio.com/mods/color-variants/) · [GitHub Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/issues) · [LICENSE](../LICENSE.md) · [Python](https://docs.python.org/3.12/license.html)
+[TS1 Mod Studio](https://ts1modstudio.com/) · [GitHub Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/issues) · [LICENSE](../LICENSE.md) · [Python](https://docs.python.org/3.12/license.html)

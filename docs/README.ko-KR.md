@@ -49,4 +49,4 @@ Four Seasons는 나중에 설치해도 됩니다. 같은 Sims.exe를 선택하�
 
 ---
 
-[TS1 Mod Studio](https://ts1modstudio.com/mods/color-variants/) · [GitHub Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/issues) · [LICENSE](../LICENSE.md) · [Python](https://docs.python.org/3.12/license.html)
+[TS1 Mod Studio](https://ts1modstudio.com/) · [GitHub Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/issues) · [LICENSE](../LICENSE.md) · [Python](https://docs.python.org/3.12/license.html)
