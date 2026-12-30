@@ -6,9 +6,19 @@
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · **繁體中文** · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**購買模式** · 按一下目錄中的一個圖示，即可查看 Four Seasons 中 Lino 抽屜櫃的全部 27 種表面款式。
+
+![遊戲內預覽 · Lino · 款式 (27)](../media/buy-mode.webp)
+
+**建議組合** · 已選取沙發和扶手椅。每張海報都會保留自己的圖示。
+
+![顏色款式 · 建議組合 (2/5)](../media/editor-zh-TW.png)
+
 ## 安裝並開啟
 
 請先關閉遊戲並備份存檔。可選擇是否安裝 Four Seasons。 執行安裝程式。確認偵測到的遊戲或選取 Sims.exe，然後按一下「安裝並開啟」。
+
+桌面捷徑會以視窗模式啟動《模擬市民》，並載入已儲存的組合。若要修改組合，請從開始功能表開啟編輯器。
 
 只為目前的使用者安裝編輯器。你的遊戲檔案和群組都會保留。
 
@@ -18,8 +28,6 @@
 - The Sims Complete Collection 1.91
 
 ## 建議組合 → 建立所選群組
-
-![建議組合](../media/editor-zh-TW.png)
 
 編輯器會先檢查物品的類別、用地類型、佔用的格子和功能，再比較內部名稱以及縮圖的輪廓和明暗分布。同一編號系列中，圖案不同的物品也可能有相同的輪廓，例如海報。點選圖塊即可預覽各種款式。只會儲存目前清單中已勾選的群組。
 

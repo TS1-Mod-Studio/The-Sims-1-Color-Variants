@@ -6,9 +6,19 @@ Agrupa los colores en una sola casilla y usa el pincel para cambiar el color de 
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · **Español** · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Modo Comprar** · Una sola ficha del catálogo muestra los 27 acabados del mueble Lino de Four Seasons.
+
+![Vista en el juego · Lino · Variantes (27)](../media/buy-mode.webp)
+
+**Sugerencias** · Los sofás y los sillones están seleccionados. Los pósteres seguirán en fichas separadas.
+
+![Variantes de color · Sugerencias (2/5)](../media/editor-es-ES.png)
+
 ## Instalar y abrir
 
 Cierra el juego y haz una copia de tus partidas guardadas. Four Seasons es opcional. Ejecuta el instalador. Comprueba el juego detectado o selecciona Sims.exe y haz clic en Instalar y abrir.
+
+El acceso directo del escritorio inicia Los Sims en una ventana con tus grupos guardados. Para cambiarlos, abre el editor desde el menú Inicio.
 
 El editor se instalará solo para tu cuenta. Tus grupos y los archivos del juego se conservarán.
 
@@ -18,8 +28,6 @@ El editor se instalará solo para tu cuenta. Tus grupos y los archivos del juego
 - The Sims Complete Collection 1.91
 
 ## Sugerencias → Crear seleccionados
-
-![Sugerencias](../media/editor-es-ES.png)
 
 El editor comprueba la categoría, el tipo de solar, las casillas ocupadas y el comportamiento de los objetos. Después compara los nombres internos, los contornos y el sombreado de las miniaturas. En una serie numerada, un mismo contorno puede corresponder a diseños distintos, como los de los pósteres. Haz clic en una miniatura para ver las variantes. Solo se guardarán los grupos marcados de la lista visible.
 

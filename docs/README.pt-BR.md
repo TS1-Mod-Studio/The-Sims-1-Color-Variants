@@ -6,9 +6,19 @@ Agrupe as cores em um único bloco e use o pincel para mudar a cor dos objetos j
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · **Português (Brasil)** · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Modo Compra** · Um único item do catálogo mostra os 27 acabamentos do armário Lino de Four Seasons.
+
+![Prévia no jogo · Lino · Variações (27)](../media/buy-mode.webp)
+
+**Sugestões** · Os sofás e as poltronas estão selecionados. Os pôsteres continuam em espaços separados.
+
+![Variações de cor · Sugestões (2/5)](../media/editor-pt-BR.png)
+
 ## Instalar e abrir
 
 Feche o jogo e faça uma cópia dos jogos salvos. Four Seasons é opcional. Execute o instalador. Confira o jogo detectado ou selecione Sims.exe e clique em Instalar e abrir.
+
+O atalho na área de trabalho inicia The Sims em uma janela com os grupos salvos. Para modificá-los, abra o editor pelo menu Iniciar.
 
 O editor será instalado apenas para a sua conta. Seus grupos e arquivos do jogo serão mantidos.
 
@@ -18,8 +28,6 @@ O editor será instalado apenas para a sua conta. Seus grupos e arquivos do jogo
 - The Sims Complete Collection 1.91
 
 ## Sugestões → Criar selecionados
-
-![Sugestões](../media/editor-pt-BR.png)
 
 O editor verifica a categoria, o tipo de lote, os quadrados ocupados e o funcionamento dos objetos. Depois compara os nomes internos, os contornos e o sombreamento das miniaturas. Em uma série numerada, imagens diferentes podem ter o mesmo contorno, como nos pôsteres. Clique em um bloco para ver as variantes. Apenas os grupos marcados na lista visível serão salvos.
 

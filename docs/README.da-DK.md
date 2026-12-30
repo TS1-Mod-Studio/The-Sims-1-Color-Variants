@@ -6,9 +6,19 @@ Saml farverne på ét felt, og brug penslen til at skifte farve på placerede ge
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · **Dansk** · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Købstilstand** · Ét felt i kataloget viser alle 27 varianter af Lino-skabet fra Four Seasons.
+
+![Visning i spillet · Lino · Varianter (27)](../media/buy-mode.webp)
+
+**Forslag** · Sofaer og lænestole er valgt. Plakaterne beholder hver sit felt.
+
+![Farvevarianter · Forslag (2/5)](../media/editor-da-DK.png)
+
 ## Installer og åbn
 
 Luk spillet, og tag en sikkerhedskopi af dine gemte spil. Four Seasons er valgfrit. Start installationsprogrammet. Kontrollér det fundne spil, eller vælg Sims.exe, og klik på Installer og åbn.
+
+Genvejen på skrivebordet starter The Sims i et vindue med dine gemte grupper. Åbn editoren fra menuen Start for at ændre dem.
 
 Editoren installeres kun for din konto. Dine spilfiler og grupper bevares.
 
@@ -18,8 +28,6 @@ Editoren installeres kun for din konto. Dine spilfiler og grupper bevares.
 - The Sims Complete Collection 1.91
 
 ## Forslag → Opret valgte grupper
-
-![Forslag](../media/editor-da-DK.png)
 
 Programmet kontrollerer kategori, grundtype, optagede felter og genstandenes funktion. Derefter sammenligner det interne navne, omrids og skygger på miniaturebillederne. I en nummereret serie kan forskellige motiver have samme omrids, som på plakater. Klik på en flise for at se varianterne. Kun markerede grupper på den viste liste gemmes.
 

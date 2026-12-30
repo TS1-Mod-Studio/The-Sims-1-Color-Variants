@@ -6,9 +6,19 @@ Regroupez les couleurs sur une vignette et repeignez les objets placés avec le 
 
 [English](../README.md) · **Français** · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Mode Achat** · Une seule vignette du catalogue donne accès aux 27 finitions du meuble Lino de Four Seasons.
+
+![Aperçu dans le jeu · Lino · Variantes (27)](../media/buy-mode.webp)
+
+**Suggestions de groupes** · Les canapés et les fauteuils sont sélectionnés. Les affiches garderont chacune leur vignette.
+
+![Variantes de couleur · Suggestions de groupes (2/5)](../media/editor-fr-FR.png)
+
 ## Installer et ouvrir
 
 Fermez le jeu et faites une copie de vos sauvegardes. Four Seasons est facultatif. Lancez le programme d’installation. Vérifiez le jeu détecté ou sélectionnez Sims.exe, puis cliquez sur Installer et ouvrir.
+
+Le raccourci du bureau lance Les Sims en mode fenêtré avec vos groupes enregistrés. Pour les modifier, ouvrez l’éditeur depuis le menu Démarrer.
 
 L’éditeur sera installé pour votre compte uniquement. Vos groupes et les fichiers du jeu resteront en place.
 
@@ -18,8 +28,6 @@ L’éditeur sera installé pour votre compte uniquement. Vos groupes et les fic
 - The Sims Complete Collection 1.91
 
 ## Suggestions de groupes → Créer la sélection
-
-![Suggestions de groupes](../media/editor-fr-FR.png)
 
 L’éditeur vérifie la catégorie, le type de terrain, les cases occupées et le fonctionnement des objets. Il compare ensuite les noms internes, les contours et les ombres des vignettes. Dans une série numérotée, un même contour peut réunir des motifs différents, comme des affiches. Cliquez sur une vignette pour voir les variantes. Seuls les groupes cochés de la liste affichée seront enregistrés.
 

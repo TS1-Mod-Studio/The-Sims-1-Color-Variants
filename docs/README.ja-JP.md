@@ -6,9 +6,19 @@
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · **日本語** · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**購入モード** · カタログのアイコンを1つ選ぶと、Four Seasons のキャビネット「Lino」の仕上げが全27種類表示されます。
+
+![ゲーム内の表示例 · Lino · バリエーション (27)](../media/buy-mode.webp)
+
+**候補** · ソファとアームチェアを選択しています。ポスターはそれぞれ別のアイコンのままです。
+
+![カラーバリエーション · 候補 (2/5)](../media/editor-ja-JP.png)
+
 ## インストールして開く
 
 ゲームを終了し、セーブデータをバックアップしてください。Four Seasons は任意です。 インストーラーを起動します。検出されたゲームを確認するか、Sims.exe を選択して「インストールして開く」をクリックします。
+
+デスクトップのショートカットから、保存したグループを使って The Sims をウィンドウモードで起動できます。グループを変更するには、スタートメニューからエディターを開きます。
 
 現在のユーザーのみにエディターをインストールします。ゲームファイルとグループはそのまま残ります。
 
@@ -18,8 +28,6 @@
 - The Sims Complete Collection 1.91
 
 ## 候補 → 選択したグループを作成
-
-![候補](../media/editor-ja-JP.png)
 
 カテゴリー、区画の種類、使用するマスの配置、オブジェクトの動作を確認し、内部名とサムネイルの輪郭や陰影を比べます。番号付きのシリーズでは、ポスターのように絵柄が異なっていても、輪郭が同じなら候補に入ることがあります。タイルをクリックすると各バリエーションを確認できます。表示中の一覧でチェックしたグループだけが保存されます。
 

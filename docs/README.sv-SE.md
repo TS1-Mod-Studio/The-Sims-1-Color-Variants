@@ -6,9 +6,19 @@ Samla färgerna på en ruta och använd penseln för att färga om placerade fö
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · **Svenska** · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Köpläge** · En ruta i katalogen visar alla 27 varianter av Lino-skåpet från Four Seasons.
+
+![Förhandsvisning i spelet · Lino · Varianter (27)](../media/buy-mode.webp)
+
+**Förslag** · Sofforna och fåtöljerna är markerade. Affischerna behåller var sin ruta.
+
+![Färgvarianter · Förslag (2/5)](../media/editor-sv-SE.png)
+
 ## Installera och öppna
 
 Stäng spelet och säkerhetskopiera dina sparade spel. Four Seasons är valfritt. Starta installationsprogrammet. Kontrollera det upptäckta spelet eller välj Sims.exe och klicka på Installera och öppna.
+
+Genvägen på skrivbordet startar The Sims i ett fönster med dina sparade grupper. Öppna redigeraren från Start-menyn för att ändra dem.
 
 Redigeraren installeras bara för ditt konto. Dina spelfiler och grupper finns kvar.
 
@@ -18,8 +28,6 @@ Redigeraren installeras bara för ditt konto. Dina spelfiler och grupper finns k
 - The Sims Complete Collection 1.91
 
 ## Förslag → Skapa valda grupper
-
-![Förslag](../media/editor-sv-SE.png)
 
 Programmet kontrollerar kategori, tomttyp, vilka rutor föremålen tar upp och hur de fungerar. Sedan jämförs interna namn, konturer och skuggning i miniatyrerna. I en numrerad serie kan olika motiv ha samma kontur, till exempel på affischer. Klicka på en ruta för att se varianterna. Bara markerade grupper i listan som visas sparas.
 

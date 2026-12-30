@@ -6,9 +6,19 @@ Samle fargene på én rute og bruk penselen til å endre farge på plasserte gje
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · **Norsk** · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Kjøpemodus** · Én rute i katalogen viser alle 27 variantene av Lino-skapet fra Four Seasons.
+
+![Forhåndsvisning i spillet · Lino · Varianter (27)](../media/buy-mode.webp)
+
+**Forslag** · Sofaene og lenestolene er valgt. Plakatene beholder hver sin rute.
+
+![Fargevarianter · Forslag (2/5)](../media/editor-nb-NO.png)
+
 ## Installer og åpne
 
 Lukk spillet og ta en sikkerhetskopi av lagrede spill. Four Seasons er valgfritt. Start installasjonsprogrammet. Kontroller spillet som ble funnet, eller velg Sims.exe og klikk på Installer og åpne.
+
+Snarveien på skrivebordet starter The Sims i et vindu med de lagrede gruppene dine. Åpne redigeringsverktøyet fra Start-menyen for å endre dem.
 
 Redigeringsverktøyet installeres bare for kontoen din. Spillfilene og gruppene dine beholdes.
 
@@ -18,8 +28,6 @@ Redigeringsverktøyet installeres bare for kontoen din. Spillfilene og gruppene 
 - The Sims Complete Collection 1.91
 
 ## Forslag → Opprett valgte grupper
-
-![Forslag](../media/editor-nb-NO.png)
 
 Programmet sjekker kategori, tomtetype, hvilke ruter gjenstandene opptar og hvordan de fungerer. Deretter sammenligner det interne navn, omriss og skygger i miniatyrbildene. I en nummerert serie kan ulike motiver ha samme omriss, for eksempel på plakater. Klikk på en rute for å se variantene. Bare merkede grupper i listen som vises blir lagret.
 

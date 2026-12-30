@@ -6,9 +6,19 @@ Połącz kolory na jednym kafelku i zmieniaj wygląd postawionych przedmiotów p
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · **Polski** · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Kupowanie** · Kliknięcie jednego kafelka pokazuje 27 wykończeń szafki Lino z Four Seasons.
+
+![Podgląd w grze · Lino · Warianty (27)](../media/buy-mode.webp)
+
+**Propozycje** · Zaznaczono kanapy i fotele. Plakaty zostaną na osobnych kafelkach.
+
+![Warianty kolorystyczne · Propozycje (2/5)](../media/editor-pl-PL.png)
+
 ## Zainstaluj i otwórz
 
 Najpierw zamknij grę i zrób kopię zapisów. Four Seasons jest opcjonalny. Uruchom instalator. Sprawdź znalezioną grę lub wskaż Sims.exe i kliknij Zainstaluj i otwórz.
+
+Skrót na pulpicie uruchamia The Sims w oknie z zapisanymi grupami. Aby je zmienić, otwórz edytor z menu Start.
 
 Instalujesz edytor tylko dla siebie. Pliki gry i Twoje grupy zostają na miejscu.
 
@@ -18,8 +28,6 @@ Instalujesz edytor tylko dla siebie. Pliki gry i Twoje grupy zostają na miejscu
 - The Sims Complete Collection 1.91
 
 ## Propozycje → Utwórz zaznaczone
-
-![Propozycje](../media/editor-pl-PL.png)
 
 Program sprawdza kategorię, typ parceli, układ zajętych pól i działanie przedmiotów. Następnie porównuje wewnętrzne nazwy, obrysy i cieniowanie miniatur. W numerowanej serii identyczny obrys może łączyć różne wzory, np. plakaty. Kliknij kafelek, żeby obejrzeć warianty. Zapiszesz tylko zaznaczone grupy widoczne na liście.
 

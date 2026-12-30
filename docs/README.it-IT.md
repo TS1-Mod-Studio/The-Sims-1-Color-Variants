@@ -6,9 +6,19 @@ Riunisci i colori in una sola casella e usa il pennello per ricolorare gli ogget
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · **Italiano** · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Modalità Compra** · Una sola casella del catalogo mostra tutte le 27 finiture del mobile Lino di Four Seasons.
+
+![Anteprima nel gioco · Lino · Varianti (27)](../media/buy-mode.webp)
+
+**Proposte** · I divani e le poltrone sono selezionati. I poster resteranno in caselle separate.
+
+![Varianti di colore · Proposte (2/5)](../media/editor-it-IT.png)
+
 ## Installa e apri
 
 Chiudi il gioco e fai una copia dei salvataggi. Four Seasons è facoltativo. Avvia il programma di installazione. Verifica il gioco rilevato o seleziona Sims.exe, poi fai clic su Installa e apri.
+
+Il collegamento sul desktop avvia The Sims in modalità finestra con i gruppi salvati. Per modificarli, apri l’editor dal menu Start.
 
 L’editor verrà installato solo per il tuo account. I file del gioco e i tuoi gruppi rimarranno intatti.
 
@@ -18,8 +28,6 @@ L’editor verrà installato solo per il tuo account. I file del gioco e i tuoi 
 - The Sims Complete Collection 1.91
 
 ## Proposte → Crea gruppi scelti
-
-![Proposte](../media/editor-it-IT.png)
 
 L’editor verifica categoria, tipo di lotto, caselle occupate e funzionamento degli oggetti. Poi confronta i nomi interni, i contorni e le ombre delle miniature. In una serie numerata, immagini diverse possono avere lo stesso contorno, come nel caso dei poster. Fai clic su un riquadro per vedere le varianti. Verranno salvati solo i gruppi selezionati nella lista visibile.
 

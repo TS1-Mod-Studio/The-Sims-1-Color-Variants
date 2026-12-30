@@ -6,9 +6,19 @@ Kokoa värit yhteen ruutuun ja vaihda sijoitettujen esineiden väriä siveltimel
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · **Suomi** · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Ostotila** · Yhdestä luettelon ruudusta näet Four Seasonsin Lino-kaapin kaikki 27 pintavaihtoehtoa.
+
+![Esikatselu pelissä · Lino · Vaihtoehdot (27)](../media/buy-mode.webp)
+
+**Ehdotukset** · Sohvat ja nojatuolit on valittu. Julisteet jäävät omiin ruutuihinsa.
+
+![Värivaihtoehdot · Ehdotukset (2/5)](../media/editor-fi-FI.png)
+
 ## Asenna ja avaa
 
 Sulje peli ja varmuuskopioi tallennukset. Four Seasons on valinnainen. Käynnistä asennusohjelma. Tarkista löytynyt peli tai valitse Sims.exe ja napsauta Asenna ja avaa.
+
+Työpöydän pikakuvake käynnistää The Simsin ikkunassa ja ottaa tallennetut ryhmät käyttöön. Voit muokata ryhmiä avaamalla editorin Käynnistä-valikosta.
 
 Muokkain asennetaan vain omalle käyttäjätilillesi. Pelitiedostot ja ryhmät säilyvät.
 
@@ -18,8 +28,6 @@ Muokkain asennetaan vain omalle käyttäjätilillesi. Pelitiedostot ja ryhmät s
 - The Sims Complete Collection 1.91
 
 ## Ehdotukset → Luo valitut ryhmät
-
-![Ehdotukset](../media/editor-fi-FI.png)
 
 Ohjelma tarkistaa esineiden luokan, tonttityypin, käytetyt ruudut ja toiminnan. Sitten se vertaa sisäisiä nimiä sekä pienoiskuvien ääriviivoja ja varjostusta. Numeroidussa sarjassa eri kuvioilla voi olla samat ääriviivat, kuten julisteissa. Näet vaihtoehdot napsauttamalla ruutua. Vain näkyvästä luettelosta valitut ryhmät tallennetaan.
 

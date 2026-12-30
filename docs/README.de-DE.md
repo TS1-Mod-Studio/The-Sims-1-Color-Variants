@@ -6,9 +6,19 @@ Fasse Farben auf einer Kachel zusammen und färbe platzierte Objekte mit dem Pin
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · **Deutsch** · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Kaufmodus** · Ein Klick auf eine Kachel im Katalog zeigt alle 27 Ausführungen des Lino-Schranks aus Four Seasons.
+
+![Vorschau im Spiel · Lino · Varianten (27)](../media/buy-mode.webp)
+
+**Vorschläge** · Sofas und Sessel sind ausgewählt. Die Poster behalten ihre eigenen Kacheln.
+
+![Farbvarianten · Vorschläge (2/5)](../media/editor-de-DE.png)
+
 ## Installieren und öffnen
 
 Schließe zuerst das Spiel und sichere deine Spielstände. Four Seasons ist optional. Starte das Installationsprogramm. Prüfe das erkannte Spiel oder wähle Sims.exe und klicke auf Installieren und öffnen.
+
+Die Desktopverknüpfung startet Die Sims im Fenstermodus mit deinen gespeicherten Gruppen. Zum Bearbeiten öffnest du den Editor über das Startmenü.
 
 Der Editor wird nur für dein Benutzerkonto installiert. Deine Spieldateien und Gruppen bleiben erhalten.
 
@@ -18,8 +28,6 @@ Der Editor wird nur für dein Benutzerkonto installiert. Deine Spieldateien und 
 - The Sims Complete Collection 1.91
 
 ## Vorschläge → Auswahl erstellen
-
-![Vorschläge](../media/editor-de-DE.png)
 
 Der Editor prüft Kategorie, Grundstückstyp, belegte Felder und Verhalten der Objekte. Dann vergleicht er interne Namen, Umrisse und Schattierungen der Vorschaubilder. Bei nummerierten Serien können unterschiedliche Motive denselben Umriss haben, etwa bei Postern. Klicke für die Vorschau auf eine Kachel. Nur markierte Gruppen der aktuellen Liste werden gespeichert.
 

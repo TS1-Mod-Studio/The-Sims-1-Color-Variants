@@ -6,9 +6,19 @@
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · **한국어**
 
+**구입 모드** · 카탈로그에서 아이콘 하나를 선택하면 Four Seasons의 Lino 서랍장 마감 27가지를 모두 볼 수 있습니다.
+
+![게임 내 미리 보기 · Lino · 색상 (27)](../media/buy-mode.webp)
+
+**추천 그룹** · 소파와 안락의자를 선택했습니다. 포스터는 각각 별도의 아이콘으로 남습니다.
+
+![색상별 변형 · 추천 그룹 (2/5)](../media/editor-ko-KR.png)
+
 ## 설치 후 열기
 
 먼저 게임을 종료하고 저장 파일을 백업하세요. Four Seasons는 선택 사항입니다. 설치 프로그램을 실행하세요. 감지된 게임을 확인하거나 Sims.exe를 선택한 후 ‘설치 후 열기’를 클릭하세요.
+
+바탕 화면 바로 가기로 The Sims를 시작하면 창 모드로 실행되고 저장한 그룹이 적용됩니다. 그룹을 변경하려면 시작 메뉴에서 편집기를 여세요.
 
 현재 계정에만 편집기를 설치합니다. 게임 파일과 그룹은 그대로 유지됩니다.
 
@@ -18,8 +28,6 @@
 - The Sims Complete Collection 1.91
 
 ## 추천 그룹 → 선택한 그룹 만들기
-
-![추천 그룹](../media/editor-ko-KR.png)
 
 편집기는 사물의 분류, 부지 유형, 차지하는 칸의 배치와 동작을 확인한 다음 내부 이름과 미리 보기 이미지의 윤곽 및 명암을 비교합니다. 번호가 붙은 시리즈에서는 포스터처럼 그림이 달라도 윤곽이 같으면 함께 추천될 수 있습니다. 타일을 클릭하면 각 디자인을 볼 수 있습니다. 현재 목록에서 체크한 그룹만 저장됩니다.
 

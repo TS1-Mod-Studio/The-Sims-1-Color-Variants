@@ -6,9 +6,19 @@ Zet alle kleuren op één tegel en gebruik de kwast om geplaatste voorwerpen opn
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · **Nederlands** · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**Koopmodus** · Eén tegel in de catalogus toont alle 27 afwerkingen van het Lino-kastje uit Four Seasons.
+
+![Voorbeeld in het spel · Lino · Varianten (27)](../media/buy-mode.webp)
+
+**Suggesties** · De banken en fauteuils zijn geselecteerd. De posters houden elk een eigen tegel.
+
+![Kleurvarianten · Suggesties (2/5)](../media/editor-nl-NL.png)
+
 ## Installeren en openen
 
 Sluit het spel en maak een reservekopie van je opgeslagen spellen. Four Seasons is optioneel. Start het installatieprogramma. Controleer het gevonden spel of selecteer Sims.exe en klik op Installeren en openen.
+
+De snelkoppeling op het bureaublad start The Sims in een venster met je opgeslagen groepen. Open de editor via het startmenu om ze te wijzigen.
 
 De editor wordt alleen voor jouw account geïnstalleerd. Je spelbestanden en groepen blijven behouden.
 
@@ -18,8 +28,6 @@ De editor wordt alleen voor jouw account geïnstalleerd. Je spelbestanden en gro
 - The Sims Complete Collection 1.91
 
 ## Suggesties → Selectie groeperen
-
-![Suggesties](../media/editor-nl-NL.png)
 
 De editor controleert de categorie, het kaveltype, de gebruikte vakjes en het gedrag van objecten. Daarna vergelijkt hij de interne namen, omtrekken en schaduwen van de miniaturen. In een genummerde reeks kunnen verschillende ontwerpen dezelfde omtrek hebben, zoals bij posters. Klik op een tegel om de varianten te bekijken. Alleen de aangevinkte groepen in de zichtbare lijst worden opgeslagen.
 

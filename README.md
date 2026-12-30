@@ -6,9 +6,19 @@ Group colors on one tile and use the brush to recolor placed objects. Select sug
 
 **English** · [Français](docs/README.fr-FR.md) · [Deutsch](docs/README.de-DE.md) · [Italiano](docs/README.it-IT.md) · [Español](docs/README.es-ES.md) · [Nederlands](docs/README.nl-NL.md) · [Dansk](docs/README.da-DK.md) · [Svenska](docs/README.sv-SE.md) · [Norsk](docs/README.nb-NO.md) · [Suomi](docs/README.fi-FI.md) · [Português (Brasil)](docs/README.pt-BR.md) · [日本語](docs/README.ja-JP.md) · [Polski](docs/README.pl-PL.md) · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-TW.md) · [ไทย](docs/README.th-TH.md) · [한국어](docs/README.ko-KR.md)
 
+**Buy mode** · One catalog tile opens all 27 finishes for the Lino cabinet from Four Seasons.
+
+![In-game preview · Lino · Variants (27)](media/buy-mode.webp)
+
+**Suggestions** · The sofa and chair are selected for grouping. The posters stay on separate tiles.
+
+![Color variants · Suggestions (2/5)](media/editor-en-US.png)
+
 ## Install and open
 
 Close the game and back up your saves first. Four Seasons is optional. Run the installer. Check the game it found or select Sims.exe, then click Install and open.
+
+The desktop shortcut starts The Sims in a window with your saved groups. Open the editor from the Start menu to change them.
 
 The editor installs just for you. Your game files and groups stay in place.
 
@@ -18,8 +28,6 @@ The editor installs just for you. Your game files and groups stay in place.
 - The Sims Complete Collection 1.91
 
 ## Suggestions → Create selected
-
-![Suggestions](media/editor-en-US.png)
 
 The editor checks categories, lot types, footprints and behavior. It then compares internal names, outlines and thumbnail shading. The same outline in a numbered series can match different designs, such as posters. Click a tile to preview the variants. Only checked groups in the current list will be saved.
 

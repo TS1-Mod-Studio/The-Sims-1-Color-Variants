@@ -6,9 +6,19 @@
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · **简体中文** · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
+**购买模式** · 点击目录中的一个图标，即可查看 Four Seasons 中 Lino 抽屉柜的全部 27 种饰面。
+
+![游戏内预览 · Lino · 款式 (27)](../media/buy-mode.webp)
+
+**推荐组合** · 已选中沙发和扶手椅。海报仍将分别显示在各自的图标下。
+
+![颜色款式 · 推荐组合 (2/5)](../media/editor-zh-CN.png)
+
 ## 安装并打开
 
 请先关闭游戏并备份存档。可选装 Four Seasons。 运行安装程序。确认检测到的游戏或选择 Sims.exe，然后点击“安装并打开”。
+
+桌面快捷方式会以窗口模式启动《模拟人生》，并加载已保存的组合。要修改组合，请从开始菜单打开编辑器。
 
 仅为当前用户安装编辑器。你的游戏文件和分组将保留。
 
@@ -18,8 +28,6 @@
 - The Sims Complete Collection 1.91
 
 ## 推荐组合 → 创建所选分组
-
-![推荐组合](../media/editor-zh-CN.png)
 
 编辑器先检查物品的类别、用地类型、占用的方格和功能，再比较内部名称以及缩略图的轮廓和明暗分布。同一编号系列中，图案不同的物品也可能有相同的轮廓，例如海报。点击图块即可预览各个款式。只有当前列表中已勾选的分组才会保存。
 
