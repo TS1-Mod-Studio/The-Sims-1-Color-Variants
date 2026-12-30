@@ -35,7 +35,7 @@ Programmet sjekker kategori, tomtetype, hvilke ruter gjenstandene opptar og hvor
 
 ## Start spillet · Pensel
 
-Bruk penselen i kjøpe- eller byggemodus for å skifte farge på plasserte gjenstander. Velg penselen, klikk på en ledig gjenstand og velg en farge. Høyreklikk for å avslutte. Lagre tomten for å beholde endringen. Start spillet på nytt fra redigeringsverktøyet etter at du har endret grupper.
+Bruk penselen i kjøpe- eller byggemodus for å skifte farge på plasserte gjenstander. Velg penselen, klikk på en ledig gjenstand og velg en farge. Høyreklikk for å avslutte. Lagre tomten for å beholde endringen. Start spillet på nytt etter at du har endret grupper.
 
 **Kun katalog**  ·  Variantene har ulike deler eller funksjoner. Du kan fortsatt velge dem ved kjøp.
 

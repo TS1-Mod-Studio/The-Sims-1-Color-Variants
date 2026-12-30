@@ -35,7 +35,7 @@ Ohjelma tarkistaa esineiden luokan, tonttityypin, käytetyt ruudut ja toiminnan.
 
 ## Käynnistä peli · Sivellin
 
-Vaihda sijoitetun esineen väriä siveltimellä osto- tai rakennustilassa. Valitse sivellin, napsauta vapaata esinettä ja valitse väri. Lopeta hiiren oikealla painikkeella. Säilytä muutos tallentamalla tontti. Käynnistä peli muokkaimesta uudelleen ryhmien muokkaamisen jälkeen.
+Vaihda sijoitetun esineen väriä siveltimellä osto- tai rakennustilassa. Valitse sivellin, napsauta vapaata esinettä ja valitse väri. Lopeta hiiren oikealla painikkeella. Säilytä muutos tallentamalla tontti. Käynnistä peli uudelleen ryhmien muokkaamisen jälkeen.
 
 **Vain luettelossa**  ·  Vaihtoehtojen osat tai toiminnot eroavat toisistaan. Voit valita vaihtoehdon ostaessasi esineen.
 

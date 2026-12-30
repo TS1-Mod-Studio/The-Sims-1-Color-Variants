@@ -35,7 +35,7 @@ El editor comprueba la categoría, el tipo de solar, las casillas ocupadas y el 
 
 ## Iniciar juego · Pincel
 
-Usa el pincel en el modo Comprar o Construir para cambiar el color de los objetos colocados. Elige el pincel, haz clic en un objeto que no se esté usando y elige un color. Haz clic derecho para terminar. Guarda el solar para conservar el cambio. Si modificas los grupos, reinicia el juego desde el editor.
+Usa el pincel en el modo Comprar o Construir para cambiar el color de los objetos colocados. Elige el pincel, haz clic en un objeto que no se esté usando y elige un color. Haz clic derecho para terminar. Guarda el solar para conservar el cambio. Si modificas los grupos, reinicia el juego.
 
 **Solo catálogo**  ·  Las variantes tienen piezas o funciones diferentes. Puedes elegirlas al comprar.
 

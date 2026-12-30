@@ -35,7 +35,7 @@ L’editor verifica categoria, tipo di lotto, caselle occupate e funzionamento d
 
 ## Avvia gioco · Pennello
 
-Usa il pennello in modalità Compra o Costruisci per ricolorare gli oggetti già posizionati. Scegli il pennello, fai clic su un oggetto libero e scegli il colore. Fai clic con il tasto destro per finire. Salva il lotto per conservare la modifica. Dopo aver modificato i gruppi, riavvia il gioco dall’editor.
+Usa il pennello in modalità Compra o Costruisci per ricolorare gli oggetti già posizionati. Scegli il pennello, fai clic su un oggetto libero e scegli il colore. Fai clic con il tasto destro per finire. Salva il lotto per conservare la modifica. Dopo aver modificato i gruppi, riavvia il gioco.
 
 **Solo catalogo**  ·  Le varianti hanno componenti o funzioni diverse. Puoi comunque sceglierle quando acquisti.
 

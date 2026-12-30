@@ -35,7 +35,7 @@ The editor checks categories, lot types, footprints and behavior. It then compar
 
 ## Play · Paintbrush
 
-Use the brush in Buy or Build mode to recolor placed objects. Choose the brush, click a free object and pick a color. Right-click to finish. Save the lot to keep the change. Restart the game from the editor after editing groups.
+Use the brush in Buy or Build mode to recolor placed objects. Choose the brush, click a free object and pick a color. Right-click to finish. Save the lot to keep the change. Restart the game after editing groups.
 
 **Catalog only**  ·  The variants have different parts or behavior. You can still select them when buying.
 

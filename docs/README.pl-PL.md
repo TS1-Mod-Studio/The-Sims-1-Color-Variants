@@ -6,7 +6,7 @@ Połącz kolory na jednym kafelku i zmieniaj wygląd postawionych przedmiotów p
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · **Polski** · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
-**Kupowanie** · Kliknięcie jednego kafelka pokazuje 27 wykończeń szafki Lino z Four Seasons.
+**Kupowanie** · Kliknięcie jednego kafelka pokazuje 27 wykończeń szafki Lino z Czterech Pór Roku.
 
 ![Podgląd w grze · Lino · Warianty (27)](../media/buy-mode.webp)
 
@@ -16,7 +16,7 @@ Połącz kolory na jednym kafelku i zmieniaj wygląd postawionych przedmiotów p
 
 ## Zainstaluj i otwórz
 
-Najpierw zamknij grę i zrób kopię zapisów. Four Seasons jest opcjonalny. Uruchom instalator. Sprawdź znalezioną grę lub wskaż Sims.exe i kliknij Zainstaluj i otwórz.
+Najpierw zamknij grę i zrób kopię zapisów. Mod działa także bez Czterech Pór Roku. Uruchom instalator. Sprawdź znalezioną grę lub wskaż Sims.exe i kliknij Zainstaluj i otwórz.
 
 Skrót na pulpicie uruchamia The Sims w oknie z zapisanymi grupami. Aby je zmienić, otwórz edytor z menu Start.
 
@@ -35,15 +35,15 @@ Program sprawdza kategorię, typ parceli, układ zajętych pól i działanie prz
 
 ## Uruchom grę · Pędzel
 
-Zmień kolor postawionego przedmiotu pędzlem w trybie kupowania lub budowania. Wybierz pędzel, kliknij nieużywany przedmiot i próbkę koloru. Prawy przycisk myszy kończy malowanie. Zapisz dom, żeby zachować zmianę. Po edycji grup uruchom grę ponownie z edytora.
+Zmień kolor postawionego przedmiotu pędzlem w trybie kupowania lub budowania. Wybierz pędzel, kliknij nieużywany przedmiot i próbkę koloru. Prawy przycisk myszy kończy malowanie. Zapisz dom, żeby zachować zmianę. Po edycji grup uruchom grę ponownie.
 
 **Tylko katalog**  ·  Warianty różnią się budową lub działaniem. Kolor możesz wybrać przy zakupie.
 
-## Four Seasons
+## Cztery Pory Roku
 
-Warianty kolorystyczne od wersji 1.0.0 i edytor Four Seasons od wersji 1.4 korzystają z jednej listy dla tego folderu gry.
+Warianty kolorystyczne od wersji 1.0.0 i edytor Czterech Pór Roku od wersji 1.4 korzystają ze wspólnej listy grup dla tej samej instalacji gry.
 
-Możesz zainstalować Four Seasons później. Wskaż ten sam plik Sims.exe. Beta 4 zachowuje listę, ale jej program uruchamiający nie wczytuje własnych grup. Dopóki nie masz zgodnej wersji edytora Four Seasons, uruchamiaj grę z grupami przez Warianty kolorystyczne.
+Cztery Pory Roku możesz zainstalować później. Wskaż ten sam plik Sims.exe. Beta 4 zachowuje listę, ale jej program uruchamiający nie wczytuje własnych grup. Jeśli masz betę 4, uruchom grę przez Warianty kolorystyczne, żeby grać z własnymi grupami bez pogody.
 
 ## Odinstaluj
 
@@ -53,7 +53,7 @@ Możesz zainstalować Four Seasons później. Wskaż ten sam plik Sims.exe. Beta
 
 ## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
-Rozpakuj całe archiwum do osobnego folderu z prawem zapisu poza grą i Four Seasons. Otwórz w nim edytor. `TS1MSCatalog.exe`
+Rozpakuj całe archiwum do osobnego folderu z prawem zapisu, poza folderami gry i Czterech Pór Roku. Otwórz edytor w rozpakowanym folderze. `TS1MSCatalog.exe`
 
 ---
 

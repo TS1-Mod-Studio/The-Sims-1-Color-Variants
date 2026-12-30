@@ -35,7 +35,7 @@ O editor verifica a categoria, o tipo de lote, os quadrados ocupados e o funcion
 
 ## Iniciar jogo · Pincel
 
-Use o pincel no modo Compra ou Construção para mudar a cor de objetos já colocados. Escolha o pincel, clique em um objeto que não esteja em uso e escolha uma cor. Clique com o botão direito para terminar. Salve o lote para manter a mudança. Depois de editar os grupos, reinicie o jogo pelo editor.
+Use o pincel no modo Compra ou Construção para mudar a cor de objetos já colocados. Escolha o pincel, clique em um objeto que não esteja em uso e escolha uma cor. Clique com o botão direito para terminar. Salve o lote para manter a mudança. Depois de editar os grupos, reinicie o jogo.
 
 **Só no catálogo**  ·  As variantes têm peças ou funções diferentes. Você ainda pode escolhê-las ao comprar.
 

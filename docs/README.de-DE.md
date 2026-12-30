@@ -35,7 +35,7 @@ Der Editor prüft Kategorie, Grundstückstyp, belegte Felder und Verhalten der O
 
 ## Spiel starten · Pinsel
 
-Mit dem Pinsel im Kauf- oder Baumodus kannst du platzierte Objekte umfärben. Wähle den Pinsel, klicke auf ein unbenutztes Objekt und wähle eine Farbe. Beende den Vorgang mit einem Rechtsklick und speichere das Grundstück. Starte das Spiel nach Änderungen an den Gruppen über den Editor neu.
+Mit dem Pinsel im Kauf- oder Baumodus kannst du platzierte Objekte umfärben. Wähle den Pinsel, klicke auf ein unbenutztes Objekt und wähle eine Farbe. Beende den Vorgang mit einem Rechtsklick und speichere das Grundstück. Starte das Spiel nach Änderungen an den Gruppen neu.
 
 **Nur Katalog**  ·  Die Varianten haben unterschiedliche Teile oder Funktionen. Beim Kauf kannst du sie weiterhin auswählen.
 
