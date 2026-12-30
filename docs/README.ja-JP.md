@@ -1,8 +1,8 @@
-# The Sims 1 · カラーバリエーション 1.1.0
+# The Sims 1 · カラーバリエーション 1.0.0
 
 色違いを1つのタイルにまとめ、配置済みのアイテムはブラシで塗り替えられます。候補を選ぶか自分でグループを作り、このアプリからザ・シムズを起動してください。
 
-**[インストーラーをダウンロード · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[インストーラーをダウンロード · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · **日本語** · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@
 
 ## Four Seasons
 
-カラーバリエーション 1.1 以降と Four Seasons のエディター 1.4 以降は、このゲームフォルダーのグループ一覧を共有します。
+カラーバリエーション 1.0.0 以降と Four Seasons のエディター 1.4 以降は、このゲームフォルダーのグループ一覧を共有します。
 
 Four Seasons は後からインストールできます。同じ Sims.exe を選んでください。ベータ 4 は一覧を保持しますが、起動時に自作グループを読み込めません。対応する Four Seasons エディターを入手するまでは、カラーバリエーションから起動すると自作グループを使えます。
 
@@ -43,7 +43,7 @@ Four Seasons は後からインストールできます。同じ Sims.exe を選
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 ゲームと Four Seasons のフォルダーの外に書き込み可能な専用フォルダーを作り、アーカイブ全体を展開して、そこからエディターを開いてください。 `TS1MSCatalog.exe`
 

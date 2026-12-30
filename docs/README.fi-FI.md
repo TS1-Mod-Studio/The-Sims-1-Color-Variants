@@ -1,8 +1,8 @@
-# The Sims 1 · Värivaihtoehdot 1.1.0
+# The Sims 1 · Värivaihtoehdot 1.0.0
 
 Kokoa värit yhteen ruutuun ja vaihda sijoitettujen esineiden väriä siveltimellä. Valitse ehdotuksia tai luo omia ryhmiä ja käynnistä The Sims tästä sovelluksesta.
 
-**[Lataa asennusohjelma · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[Lataa asennusohjelma · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · **Suomi** · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@ Vaihda sijoitetun esineen väriä siveltimellä osto- tai rakennustilassa. Valit
 
 ## Four Seasons
 
-Värivaihtoehdot versiosta 1.1 ja Four Seasonsin muokkain versiosta 1.4 alkaen käyttävät tälle pelikansiolle samaa luetteloa.
+Värivaihtoehdot versiosta 1.0.0 ja Four Seasonsin muokkain versiosta 1.4 alkaen käyttävät tälle pelikansiolle samaa luetteloa.
 
 Voit asentaa Four Seasonsin myöhemmin. Valitse sama Sims.exe. Beta 4 säilyttää luettelon, mutta sen käynnistin ei lataa omia ryhmiä. Käytä ryhmiä käynnistämällä peli Värivaihtoehdot-sovelluksesta, kunnes sinulla on yhteensopiva Four Seasonsin muokkain.
 
@@ -43,7 +43,7 @@ Sulje muokkain ja käynnistä asennusohjelma uudelleen. Valitse Poista asennus, 
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 Pura koko arkisto erilliseen kirjoituskelpoiseen kansioon pelin ja Four Seasonsin ulkopuolelle. Avaa muokkain sieltä. `TS1MSCatalog.exe`
 

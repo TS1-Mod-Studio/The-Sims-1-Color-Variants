@@ -1,8 +1,8 @@
-# The Sims 1 · 颜色款式 1.1.0
+# The Sims 1 · 颜色款式 1.0.0
 
 将不同颜色的物品合并到同一格中，使用画笔给已放置的物品换色。选择建议的组合或创建自己的分组，然后从这里启动模拟人生。
 
-**[下载安装程序 · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[下载安装程序 · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · **简体中文** · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@
 
 ## Four Seasons
 
-颜色款式 1.1 及以上版本与 Four Seasons 编辑器 1.4 及以上版本共享此游戏文件夹的分组列表。
+颜色款式 1.0.0 及以上版本与 Four Seasons 编辑器 1.4 及以上版本共享此游戏文件夹的分组列表。
 
 你可以稍后安装 Four Seasons。请选择同一个 Sims.exe。Beta 4 会保留列表，但其启动器无法加载自定义分组。在获得兼容的 Four Seasons 编辑器之前，请通过颜色款式启动游戏来使用这些分组。
 
@@ -43,7 +43,7 @@
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 请将整个压缩包解压到游戏和 Four Seasons 文件夹之外的独立可写文件夹，然后从该文件夹打开编辑器。 `TS1MSCatalog.exe`
 

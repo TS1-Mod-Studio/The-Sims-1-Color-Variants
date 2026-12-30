@@ -1,8 +1,8 @@
-# The Sims 1 · Color variants 1.1.0
+# The Sims 1 · Color variants 1.0.0
 
 Group colors on one tile and use the brush to recolor placed objects. Select suggestions or create your own groups, then start The Sims from this app.
 
-**[Download installer · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[Download installer · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 **English** · [Français](docs/README.fr-FR.md) · [Deutsch](docs/README.de-DE.md) · [Italiano](docs/README.it-IT.md) · [Español](docs/README.es-ES.md) · [Nederlands](docs/README.nl-NL.md) · [Dansk](docs/README.da-DK.md) · [Svenska](docs/README.sv-SE.md) · [Norsk](docs/README.nb-NO.md) · [Suomi](docs/README.fi-FI.md) · [Português (Brasil)](docs/README.pt-BR.md) · [日本語](docs/README.ja-JP.md) · [Polski](docs/README.pl-PL.md) · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-TW.md) · [ไทย](docs/README.th-TH.md) · [한국어](docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@ Use the brush in Buy or Build mode to recolor placed objects. Choose the brush, 
 
 ## Four Seasons
 
-Color Variants 1.1 or later and the Four Seasons editor 1.4 or later share one list for this game folder.
+Color Variants 1.0.0 or later and the Four Seasons editor 1.4 or later share one list for this game folder.
 
 You can install Four Seasons later. Choose the same Sims.exe. Beta 4 preserves your list but its launcher cannot load custom groups. Use Color Variants to play with these groups until you have a compatible Four Seasons editor.
 
@@ -43,7 +43,7 @@ To uninstall, close the editor and run the installer again. Uninstall removes th
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 Extract the entire archive into its own writable folder outside the game and Four Seasons. Open the editor there. `TS1MSCatalog.exe`
 

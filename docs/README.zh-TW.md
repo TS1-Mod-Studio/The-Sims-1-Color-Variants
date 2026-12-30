@@ -1,8 +1,8 @@
-# The Sims 1 · 顏色款式 1.1.0
+# The Sims 1 · 顏色款式 1.0.0
 
 將不同顏色的物品合併至同一格，並使用畫筆為已放置的物品換色。選取建議的組合或建立自己的群組，再從這裡啟動模擬市民。
 
-**[下載安裝程式 · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[下載安裝程式 · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · **繁體中文** · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@
 
 ## Four Seasons
 
-顏色款式 1.1 以上版本與 Four Seasons 編輯器 1.4 以上版本共用此遊戲資料夾的群組清單。
+顏色款式 1.0.0 以上版本與 Four Seasons 編輯器 1.4 以上版本共用此遊戲資料夾的群組清單。
 
 你可以稍後安裝 Four Seasons。請選擇同一個 Sims.exe。Beta 4 會保留清單，但其啟動器無法載入自訂群組。在取得相容的 Four Seasons 編輯器之前，請透過顏色款式啟動遊戲來使用這些群組。
 
@@ -43,7 +43,7 @@
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 請將整個壓縮檔解壓縮到遊戲和 Four Seasons 資料夾以外的獨立可寫入資料夾，然後從該資料夾開啟編輯器。 `TS1MSCatalog.exe`
 

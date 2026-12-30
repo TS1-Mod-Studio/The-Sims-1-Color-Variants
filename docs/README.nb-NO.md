@@ -1,8 +1,8 @@
-# The Sims 1 · Fargevarianter 1.1.0
+# The Sims 1 · Fargevarianter 1.0.0
 
 Samle fargene på én rute og bruk penselen til å endre farge på plasserte gjenstander. Velg forslag eller opprett egne grupper og start The Sims herfra.
 
-**[Last ned installasjonsprogrammet · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[Last ned installasjonsprogrammet · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · **Norsk** · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@ Bruk penselen i kjøpe- eller byggemodus for å skifte farge på plasserte gjens
 
 ## Four Seasons
 
-Fargevarianter fra versjon 1.1 og Four Seasons-redigering fra versjon 1.4 bruker samme liste for denne spillmappen.
+Fargevarianter fra versjon 1.0.0 og Four Seasons-redigering fra versjon 1.4 bruker samme liste for denne spillmappen.
 
 Du kan installere Four Seasons senere. Velg samme Sims.exe. Beta 4 beholder listen, men laster ikke inn egne grupper ved oppstart. Start spillet via Fargevarianter for å bruke dem til du har et kompatibelt redigeringsprogram for Four Seasons.
 
@@ -43,7 +43,7 @@ Lukk redigeringsverktøyet og start installasjonsprogrammet på nytt. Velg Avins
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 Pakk ut hele arkivet i en egen mappe med skrivetilgang utenfor spillet og Four Seasons. Åpne redigeringsprogrammet der. `TS1MSCatalog.exe`
 

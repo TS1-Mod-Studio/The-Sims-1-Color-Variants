@@ -1,8 +1,8 @@
-# The Sims 1 · Kleurvarianten 1.1.0
+# The Sims 1 · Kleurvarianten 1.0.0
 
 Zet alle kleuren op één tegel en gebruik de kwast om geplaatste voorwerpen opnieuw te kleuren. Selecteer suggesties of maak eigen groepen en start The Sims vanuit deze app.
 
-**[Installatieprogramma downloaden · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[Installatieprogramma downloaden · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · **Nederlands** · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@ Gebruik de kwast in de koop- of bouwmodus om geplaatste voorwerpen een andere kl
 
 ## Four Seasons
 
-Kleurvarianten vanaf versie 1.1 en de Four Seasons-editor vanaf versie 1.4 delen één lijst voor deze spelmap.
+Kleurvarianten vanaf versie 1.0.0 en de Four Seasons-editor vanaf versie 1.4 delen één lijst voor deze spelmap.
 
 Je kunt Four Seasons later installeren. Kies hetzelfde bestand Sims.exe. Bèta 4 behoudt de lijst maar laadt je eigen groepen niet bij het opstarten. Start het spel via Kleurvarianten om ze te gebruiken tot je een compatibele Four Seasons-editor hebt.
 
@@ -43,7 +43,7 @@ Sluit de editor en start het installatieprogramma opnieuw. Kies Verwijderen om h
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 Pak het hele archief uit in een aparte, beschrijfbare map buiten het spel en Four Seasons. Open daar de editor. `TS1MSCatalog.exe`
 

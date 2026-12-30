@@ -1,8 +1,8 @@
-# The Sims 1 · Varianti di colore 1.1.0
+# The Sims 1 · Varianti di colore 1.0.0
 
 Riunisci i colori in una sola casella e usa il pennello per ricolorare gli oggetti già posizionati. Seleziona i suggerimenti o crea i tuoi gruppi, poi avvia The Sims da qui.
 
-**[Scarica il programma di installazione · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[Scarica il programma di installazione · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · **Italiano** · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · [ไทย](../docs/README.th-TH.md) · [한국어](../docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@ Usa il pennello in modalità Compra o Costruisci per ricolorare gli oggetti già
 
 ## Four Seasons
 
-Varianti di colore dalla versione 1.1 e l’editor di Four Seasons dalla versione 1.4 usano lo stesso elenco per questa cartella del gioco.
+Varianti di colore dalla versione 1.0.0 e l’editor di Four Seasons dalla versione 1.4 usano lo stesso elenco per questa cartella del gioco.
 
 Puoi installare Four Seasons in seguito. Scegli lo stesso file Sims.exe. La beta 4 conserva l’elenco, ma il suo programma di avvio non carica i gruppi personalizzati. Per usarli, avvia il gioco da Varianti di colore finché non hai un editor di Four Seasons compatibile.
 
@@ -43,7 +43,7 @@ Per disinstallare la mod, chiudi l’editor e riapri il programma di installazio
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 Estrai tutto l’archivio in una cartella separata con permessi di scrittura, fuori dal gioco e da Four Seasons. Apri l’editor da lì. `TS1MSCatalog.exe`
 

@@ -1,8 +1,8 @@
-# The Sims 1 · แบบสีของวัตถุ 1.1.0
+# The Sims 1 · แบบสีของวัตถุ 1.0.0
 
 รวมสีต่าง ๆ ไว้ในช่องเดียวและใช้พู่กันเปลี่ยนสีวัตถุที่วางไว้แล้ว เลือกกลุ่มที่แนะนำหรือสร้างกลุ่มเอง แล้วเริ่ม The Sims จากโปรแกรมนี้
 
-**[ดาวน์โหลดตัวติดตั้ง · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/SHA256SUMS.txt)
+**[ดาวน์โหลดตัวติดตั้ง · Windows x64](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0-Setup.exe)**  ·  [7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)  ·  [SHA-256](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/SHA256SUMS.txt)
 
 [English](../README.md) · [Français](../docs/README.fr-FR.md) · [Deutsch](../docs/README.de-DE.md) · [Italiano](../docs/README.it-IT.md) · [Español](../docs/README.es-ES.md) · [Nederlands](../docs/README.nl-NL.md) · [Dansk](../docs/README.da-DK.md) · [Svenska](../docs/README.sv-SE.md) · [Norsk](../docs/README.nb-NO.md) · [Suomi](../docs/README.fi-FI.md) · [Português (Brasil)](../docs/README.pt-BR.md) · [日本語](../docs/README.ja-JP.md) · [Polski](../docs/README.pl-PL.md) · [简体中文](../docs/README.zh-CN.md) · [繁體中文](../docs/README.zh-TW.md) · **ไทย** · [한국어](../docs/README.ko-KR.md)
 
@@ -33,7 +33,7 @@
 
 ## Four Seasons
 
-แบบสีของวัตถุรุ่น 1.1 ขึ้นไปและตัวแก้ไขของ Four Seasons รุ่น 1.4 ขึ้นไปใช้รายการกลุ่มเดียวกันสำหรับโฟลเดอร์เกมนี้
+แบบสีของวัตถุรุ่น 1.0.0 ขึ้นไปและตัวแก้ไขของ Four Seasons รุ่น 1.4 ขึ้นไปใช้รายการกลุ่มเดียวกันสำหรับโฟลเดอร์เกมนี้
 
 คุณติดตั้ง Four Seasons ภายหลังได้ ให้เลือก Sims.exe ไฟล์เดิม รุ่นเบตา 4 เก็บรายการไว้แต่ตัวเปิดเกมไม่โหลดกลุ่มที่สร้างเอง หากต้องการใช้กลุ่มเหล่านี้ ให้เปิดเกมผ่านแบบสีของวัตถุจนกว่าจะมีตัวแก้ไข Four Seasons รุ่นที่รองรับ
 
@@ -43,7 +43,7 @@
 
 `%LOCALAPPDATA%\TS1 Mod Studio\Color Variants\groups-*.json`
 
-## [7z · TS1MS-Color-Variants-1.1.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.1.0/TS1MS-Color-Variants-1.1.0.7z)
+## [7z · TS1MS-Color-Variants-1.0.0.7z](https://github.com/TS1-Mod-Studio/The-Sims-1-Color-Variants/releases/download/v1.0.0/TS1MS-Color-Variants-1.0.0.7z)
 
 แตกไฟล์ทั้งหมดลงในโฟลเดอร์แยกที่เขียนข้อมูลได้และอยู่นอกโฟลเดอร์เกมและ Four Seasons จากนั้นเปิดตัวแก้ไขในโฟลเดอร์นั้น `TS1MSCatalog.exe`
 
