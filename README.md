@@ -37,6 +37,8 @@ The editor checks categories, lot types, footprints and behavior. It then compar
 
 Use the brush in Buy or Build mode to recolor placed objects. Choose the brush, click a free object and pick a color. Right-click to finish. Save the lot to keep the change. Restart the game after editing groups.
 
+![The brush cursor over a green sofa and three color swatches in Buy Mode](media/brush.jpg)
+
 **Catalog only**  ·  The variants have different parts or behavior. You can still select them when buying.
 
 ## Four Seasons

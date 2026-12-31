@@ -37,6 +37,8 @@ Ohjelma tarkistaa esineiden luokan, tonttityypin, käytetyt ruudut ja toiminnan.
 
 Vaihda sijoitetun esineen väriä siveltimellä osto- tai rakennustilassa. Valitse sivellin, napsauta vapaata esinettä ja valitse väri. Lopeta hiiren oikealla painikkeella. Säilytä muutos tallentamalla tontti. Käynnistä peli uudelleen ryhmien muokkaamisen jälkeen.
 
+![Sivellin vihreän sohvan päällä ja kolme värinäytettä ostotilassa](../media/brush.jpg)
+
 **Vain luettelossa**  ·  Vaihtoehtojen osat tai toiminnot eroavat toisistaan. Voit valita vaihtoehdon ostaessasi esineen.
 
 ## Four Seasons

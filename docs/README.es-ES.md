@@ -37,6 +37,8 @@ El editor comprueba la categoría, el tipo de solar, las casillas ocupadas y el 
 
 Usa el pincel en el modo Comprar o Construir para cambiar el color de los objetos colocados. Elige el pincel, haz clic en un objeto que no se esté usando y elige un color. Haz clic derecho para terminar. Guarda el solar para conservar el cambio. Si modificas los grupos, reinicia el juego.
 
+![El pincel sobre un sofá verde y tres muestras de color en el modo Comprar](../media/brush.jpg)
+
 **Solo catálogo**  ·  Las variantes tienen piezas o funciones diferentes. Puedes elegirlas al comprar.
 
 ## Four Seasons

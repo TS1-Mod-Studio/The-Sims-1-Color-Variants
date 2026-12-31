@@ -37,6 +37,8 @@ Programmet kontrollerer kategori, grundtype, optagede felter og genstandenes fun
 
 Brug penslen i købs- eller byggetilstand til at skifte farve på placerede genstande. Vælg penslen, klik på en ledig genstand, og vælg en farve. Højreklik for at afslutte. Gem grunden for at bevare ændringen. Start spillet igen, når du har ændret grupperne.
 
+![Penslen over en grøn sofa og tre farveprøver i købstilstand](../media/brush.jpg)
+
 **Kun katalog**  ·  Varianterne har forskellige dele eller funktioner. Du kan stadig vælge dem ved køb.
 
 ## Four Seasons

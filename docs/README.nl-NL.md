@@ -37,6 +37,8 @@ De editor controleert de categorie, het kaveltype, de gebruikte vakjes en het ge
 
 Gebruik de kwast in de koop- of bouwmodus om geplaatste voorwerpen een andere kleur te geven. Kies de kwast, klik op een voorwerp dat niet wordt gebruikt en kies een kleur. Klik met de rechtermuisknop om te stoppen. Sla de kavel op om de wijziging te bewaren. Start het spel na het bewerken van groepen opnieuw.
 
+![Het penseel boven een groene bank en drie kleurstalen in de koopmodus](../media/brush.jpg)
+
 **Alleen catalogus**  ·  De varianten hebben andere onderdelen of functies. Je kunt ze wel kiezen bij aankoop.
 
 ## Four Seasons

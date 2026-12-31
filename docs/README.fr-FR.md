@@ -37,6 +37,8 @@ L’éditeur vérifie la catégorie, le type de terrain, les cases occupées et 
 
 Utilisez le pinceau en mode Achat ou Construction pour recolorer les objets déjà placés. Sélectionnez le pinceau, cliquez sur un objet inutilisé et choisissez une couleur. Faites un clic droit pour terminer. Sauvegardez le terrain pour conserver la couleur. Après une modification des groupes, relancez le jeu.
 
+![Le pinceau sur un canapé vert et trois échantillons de couleur en mode Achat](../media/brush.jpg)
+
 **Catalogue seul**  ·  Les variantes diffèrent par leurs éléments ou leur comportement. Vous pouvez les choisir à l’achat.
 
 ## Four Seasons

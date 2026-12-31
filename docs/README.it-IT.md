@@ -37,6 +37,8 @@ L’editor verifica categoria, tipo di lotto, caselle occupate e funzionamento d
 
 Usa il pennello in modalità Compra o Costruisci per ricolorare gli oggetti già posizionati. Scegli il pennello, fai clic su un oggetto libero e scegli il colore. Fai clic con il tasto destro per finire. Salva il lotto per conservare la modifica. Dopo aver modificato i gruppi, riavvia il gioco.
 
+![Il pennello su un divano verde e tre campioni di colore in modalità Compra](../media/brush.jpg)
+
 **Solo catalogo**  ·  Le varianti hanno componenti o funzioni diverse. Puoi comunque sceglierle quando acquisti.
 
 ## Four Seasons

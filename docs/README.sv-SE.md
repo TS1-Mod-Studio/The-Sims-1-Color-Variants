@@ -37,6 +37,8 @@ Programmet kontrollerar kategori, tomttyp, vilka rutor föremålen tar upp och h
 
 Använd penseln i köp- eller byggläget för att ändra färg på redan placerade föremål. Välj penseln, klicka på ett ledigt föremål och välj en färg. Högerklicka för att avsluta. Spara tomten för att behålla ändringen. Starta om spelet efter att du har ändrat grupperna.
 
+![Penseln över en grön soffa och tre färgprover i köpläget](../media/brush.jpg)
+
 **Endast katalog**  ·  Varianterna har olika delar eller funktioner. Du kan fortfarande välja dem när du köper föremålet.
 
 ## Four Seasons

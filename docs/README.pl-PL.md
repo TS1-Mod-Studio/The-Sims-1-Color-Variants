@@ -37,6 +37,8 @@ Program sprawdza kategorię, typ parceli, układ zajętych pól i działanie prz
 
 Zmień kolor postawionego przedmiotu pędzlem w trybie kupowania lub budowania. Wybierz pędzel, kliknij nieużywany przedmiot i próbkę koloru. Prawy przycisk myszy kończy malowanie. Zapisz dom, żeby zachować zmianę. Po edycji grup uruchom grę ponownie.
 
+![Kursor pędzla nad zieloną kanapą i trzy próbki koloru w trybie kupowania](../media/brush.jpg)
+
 **Tylko katalog**  ·  Warianty różnią się budową lub działaniem. Kolor możesz wybrać przy zakupie.
 
 ## Cztery Pory Roku
